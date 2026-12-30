@@ -9,8 +9,8 @@ use TSJIPPY;
  * Description:          This plugin adds a custom posttype named event. This creates a possibility to add a post with a date, time, location and organizer. It also allows the creation of birthdays and anniversaries. A calendar displaying all events is accessible at /events. It also adds the possibility for schedules: a mealschedule or orientantion schedule or other. Add it to any page using the shortcode <code>[schedules]</code>
  * Version:              10.9.6
  * Author:               Ewald Harmsen
- * AuthorURI:            harmseninnigeria.nl
- * Requires at least:    6.3
+ * AuthorURI:            harmsenopmissie.nl
+ * Requires at least:    7.0
  * Requires PHP:         8.3
  * Plugin URI:           https://github.com/Tsjippy/events/
  * Tested:               7.2
